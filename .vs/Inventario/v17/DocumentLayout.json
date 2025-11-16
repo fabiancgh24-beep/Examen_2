@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\inventario\\bodegas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\bodegas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|c:\\users\\fabia\\desktop\\u\\cuatri iv\\programacion 2\\inventario\\inventario\\bodegas.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\bodegas.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\inventario\\articulos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\articulos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|c:\\users\\fabia\\desktop\\u\\cuatri iv\\programacion 2\\inventario\\inventario\\tiposarticulos.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\tiposarticulos.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\inventario\\tiposarticulos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\tiposarticulos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\inventario\\bodegas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\bodegas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|c:\\users\\fabia\\desktop\\u\\cuatri iv\\programacion 2\\inventario\\inventario\\articulos.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\articulos.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\inventario\\inicio.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\inicio.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\inventario\\articulos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\articulos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|c:\\users\\fabia\\desktop\\u\\cuatri iv\\programacion 2\\inventario\\inventario\\tiposarticulos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\tiposarticulos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\inventario\\css\\estilo.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\css\\estilo.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\inventario\\scripts\\inventario_script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\scripts\\inventario_script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\inventario\\inicio.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\inicio.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\inventario\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2A2CF6DA-3FD8-40CB-9964-DB5DCAC17D11}|Inventario\\Inventario.csproj|solutionrelative:inventario\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TiposArticulos.aspx",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\TiposArticulos.aspx",
+              "RelativeDocumentMoniker": "Inventario\\TiposArticulos.aspx",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\TiposArticulos.aspx",
+              "RelativeToolTip": "Inventario\\TiposArticulos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-16T18:30:37.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Articulos.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Articulos.aspx.cs",
+              "RelativeDocumentMoniker": "Inventario\\Articulos.aspx.cs",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Articulos.aspx.cs",
+              "RelativeToolTip": "Inventario\\Articulos.aspx.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAcwKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T18:33:16.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Articulos.aspx",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Articulos.aspx",
+              "RelativeDocumentMoniker": "Inventario\\Articulos.aspx",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Articulos.aspx",
+              "RelativeToolTip": "Inventario\\Articulos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-16T18:32:11.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Inicio.aspx",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Inicio.aspx",
+              "RelativeDocumentMoniker": "Inventario\\Inicio.aspx",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Inicio.aspx",
+              "RelativeToolTip": "Inventario\\Inicio.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-16T18:28:02.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Articulos.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Articulos.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Inventario\\Articulos.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Articulos.aspx.designer.cs",
+              "RelativeToolTip": "Inventario\\Articulos.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:07:40.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TiposArticulos.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\TiposArticulos.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Inventario\\TiposArticulos.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\TiposArticulos.aspx.designer.cs",
+              "RelativeToolTip": "Inventario\\TiposArticulos.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:05:41.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bodegas.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Bodegas.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Inventario\\Bodegas.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Bodegas.aspx.designer.cs",
+              "RelativeToolTip": "Inventario\\Bodegas.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:04:59.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bodegas.aspx",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Bodegas.aspx",
+              "RelativeDocumentMoniker": "Inventario\\Bodegas.aspx",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Bodegas.aspx",
+              "RelativeToolTip": "Inventario\\Bodegas.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-16T18:29:22.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TiposArticulos.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\TiposArticulos.aspx.cs",
+              "RelativeDocumentMoniker": "Inventario\\TiposArticulos.aspx.cs",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\TiposArticulos.aspx.cs",
+              "RelativeToolTip": "Inventario\\TiposArticulos.aspx.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAIwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T18:31:00.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Bodegas.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Bodegas.aspx.cs",
+              "RelativeDocumentMoniker": "Inventario\\Bodegas.aspx.cs",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Bodegas.aspx.cs",
+              "RelativeToolTip": "Inventario\\Bodegas.aspx.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAQwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T18:29:55.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Inicio.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Inicio.aspx.cs",
+              "RelativeDocumentMoniker": "Inventario\\Inicio.aspx.cs",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Inicio.aspx.cs",
+              "RelativeToolTip": "Inventario\\Inicio.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T18:28:43.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "inventario_script.sql",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Scripts\\inventario_script.sql",
+              "RelativeDocumentMoniker": "Inventario\\Scripts\\inventario_script.sql",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Scripts\\inventario_script.sql",
+              "RelativeToolTip": "Inventario\\Scripts\\inventario_script.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-16T18:34:34.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "estilo.css",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\CSS\\estilo.css",
+              "RelativeDocumentMoniker": "Inventario\\CSS\\estilo.css",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\CSS\\estilo.css",
+              "RelativeToolTip": "Inventario\\CSS\\estilo.css",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-16T18:27:15.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Web.config",
+              "RelativeDocumentMoniker": "Inventario\\Web.config",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\U\\Cuatri IV\\Programacion 2\\Inventario\\Inventario\\Web.config",
+              "RelativeToolTip": "Inventario\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-16T18:34:50.035Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
